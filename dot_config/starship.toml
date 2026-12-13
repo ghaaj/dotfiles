@@ -5,6 +5,7 @@ format = """
 [](os_bg)\
 $os\
 $username\
+${env_var.USER_STATUS}\
 [](fg:os_bg bg:dir_bg)\
 $directory\
 [](fg:dir_bg bg:git_bg)\
@@ -298,3 +299,7 @@ style = 'bold fg:status_fg bg:status_error'
 recognize_signal_code = false
 map_symbol = true
 disabled = false
+
+[env_var.USER_STATUS]
+variable = '_STARSHIP_USER_STATUS'
+format = '[$env_value ](fg:os_fg bg:os_bg)'

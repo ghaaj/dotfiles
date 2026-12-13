@@ -1,4 +1,5 @@
 require("config.lazy")
+require("lsp")
 vim.env.LANG = "en_US.UTF-8"
 if vim.fn.has("win32") == 1 or vim.fn.has("win64") == 1 then
     vim.opt.shell = "pwsh.exe"
@@ -30,7 +31,7 @@ vim.opt.listchars = "tab:»-,extends:»,precedes:«,nbsp:%,space:･"
 vim.opt.autoread = true
 vim.api.nvim_set_keymap("t", "<Esc>", [[<C-\><C-n>]], { noremap = true, silent = true })
 
-vim.api.nvim_set_keymap("n", "<Esc>", "<Cmd>nohlsearch | call coc#float#close_all()<CR>", { noremap = true })
+vim.api.nvim_set_keymap("n", "<Esc>", "<Cmd>nohlsearch<CR>", { noremap = true })
 vim.api.nvim_set_keymap("n", "U", "<C-r>", { noremap = true })
 vim.api.nvim_set_keymap("n", "p", "]p`]", { noremap = true })
 vim.api.nvim_set_keymap("n", "P", "]P`]", { noremap = true })
