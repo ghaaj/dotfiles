@@ -137,3 +137,5 @@ command -v gh &> /dev/null && eval "$(gh completion -s zsh)"
 [ -f "$HOME/.config/zsh/.private.zshrc" ] && . "$HOME/.config/zsh/.private.zshrc"
 
 eval "$(starship init zsh)"
+
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
