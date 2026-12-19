@@ -139,3 +139,5 @@ command -v gh &> /dev/null && eval "$(gh completion -s zsh)"
 eval "$(starship init zsh)"
 
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
+
+eval "$(mise activate zsh)"
